@@ -1,3 +1,5 @@
+## All Live 榮 Git Commit Message Rules
+
 - <타입>: <제목> 의 형식으로 작성할 것 `-- ex. feat: 로그인 기능 추가`
 
 - 제목은 50자 이내, 변경사항 명확히 작성, 끝에 마침표 금지
